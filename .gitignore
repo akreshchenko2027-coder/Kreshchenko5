@@ -1,0 +1,24 @@
+# Build folders
+build/
+cmake-build-*/
+
+# Qt Creator
+*.pro.user
+*.user
+*.autosave
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Ninja
+*.ninja
+build.ninja
+
+# Windows
+*.exe
+*.obj
+*.o
+*.dll
